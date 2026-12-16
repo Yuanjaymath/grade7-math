@@ -77,8 +77,8 @@ lessons[31] = {
         {
           "title": "移動未知數項",
           "eq": "8x-5x+3=9",
-          "desc": "右邊的五倍艾克斯移到左邊，變成減五倍艾克斯。",
-          "alt": "右邊的五倍艾克斯移到左邊，變成減五倍艾克斯。",
+          "desc": "右邊的五倍 X 移到左邊，變成減五倍 X 。",
+          "alt": "右邊的五倍 X 移到左邊，變成減五倍 X 。",
           "start": 0,
           "reveal": 0,
           "img": "work/solutions/page31/01-01.png",
@@ -89,8 +89,8 @@ lessons[31] = {
           "eq": "8x-5x=9-3",
           "desc": "左邊的加三移到右邊，變成減三。",
           "alt": "左邊的加三移到右邊，變成減三。",
-          "start": 4.15,
-          "reveal": 4.15,
+          "start": 3.49,
+          "reveal": 3.49,
           "img": "work/solutions/page31/01-02.png",
           "width": 159
         },
@@ -99,8 +99,8 @@ lessons[31] = {
           "eq": "3x=6",
           "desc": "八減五是三，九減三是六。",
           "alt": "八減五是三，九減三是六。",
-          "start": 7.41,
-          "reveal": 7.41,
+          "start": 6.75,
+          "reveal": 6.75,
           "img": "work/solutions/page31/01-03.png",
           "width": 69
         },
@@ -109,14 +109,14 @@ lessons[31] = {
           "eq": "x=6\\div 3=2",
           "desc": "兩邊除以三，得到二。",
           "alt": "兩邊除以三，得到二。",
-          "start": 10.25,
-          "reveal": 10.25,
+          "start": 9.59,
+          "reveal": 9.59,
           "img": "work/solutions/page31/01-04.png",
           "width": 131
         }
       ],
       "video": "work/videos/page31/01.mp4",
-      "duration": 13.19
+      "duration": 12.542
     },
     {
       "name": "熟練 7｜第 2 題",
@@ -130,8 +130,8 @@ lessons[31] = {
         {
           "title": "移動未知數項",
           "eq": "14-2x+3x=4",
-          "desc": "負三倍艾克斯移到左邊，變成正三倍。",
-          "alt": "負三倍艾克斯移到左邊，變成正三倍。",
+          "desc": "負三倍 X 移到左邊，變成正三倍。",
+          "alt": "負三倍 X 移到左邊，變成正三倍。",
           "start": 0,
           "reveal": 0,
           "img": "work/solutions/page31/02-01.png",
@@ -142,8 +142,8 @@ lessons[31] = {
           "eq": "-2x+3x=4-14",
           "desc": "十四移到右邊變成減十四。",
           "alt": "十四移到右邊變成減十四。",
-          "start": 3.61,
-          "reveal": 3.61,
+          "start": 3.32,
+          "reveal": 3.32,
           "img": "work/solutions/page31/02-02.png",
           "width": 191
         },
@@ -152,14 +152,14 @@ lessons[31] = {
           "eq": "x=-10",
           "desc": "負二加三是一，四減十四是負十。",
           "alt": "負二加三是一，四減十四是負十。",
-          "start": 6.35,
-          "reveal": 6.35,
+          "start": 6.05,
+          "reveal": 6.05,
           "img": "work/solutions/page31/02-03.png",
           "width": 94
         }
       ],
       "video": "work/videos/page31/02.mp4",
-      "duration": 10.31
+      "duration": 10.022
     },
     {
       "name": "熟練 7｜第 3 題",
@@ -173,8 +173,8 @@ lessons[31] = {
         {
           "title": "移動未知數項",
           "eq": "2x+5x-7=14",
-          "desc": "負五倍艾克斯移到左邊，變成正五倍。",
-          "alt": "負五倍艾克斯移到左邊，變成正五倍。",
+          "desc": "負五倍 X 移到左邊，變成正五倍。",
+          "alt": "負五倍 X 移到左邊，變成正五倍。",
           "start": 0,
           "reveal": 0,
           "img": "work/solutions/page31/03-01.png",
@@ -185,8 +185,8 @@ lessons[31] = {
           "eq": "2x+5x=14+7",
           "desc": "減七移到右邊，變成加七。",
           "alt": "減七移到右邊，變成加七。",
-          "start": 3.51,
-          "reveal": 3.51,
+          "start": 3.21,
+          "reveal": 3.21,
           "img": "work/solutions/page31/03-02.png",
           "width": 173
         },
@@ -195,8 +195,8 @@ lessons[31] = {
           "eq": "7x=21",
           "desc": "二加五是七，十四加七是二十一。",
           "alt": "二加五是七，十四加七是二十一。",
-          "start": 6.36,
-          "reveal": 6.36,
+          "start": 6.05,
+          "reveal": 6.05,
           "img": "work/solutions/page31/03-03.png",
           "width": 82
         },
@@ -205,14 +205,14 @@ lessons[31] = {
           "eq": "x=21\\div 7=3",
           "desc": "兩邊除以七，得到三。",
           "alt": "兩邊除以七，得到三。",
-          "start": 9.72,
-          "reveal": 9.72,
+          "start": 9.42,
+          "reveal": 9.42,
           "img": "work/solutions/page31/03-04.png",
           "width": 144
         }
       ],
       "video": "work/videos/page31/03.mp4",
-      "duration": 12.686
+      "duration": 12.398
     },
     {
       "name": "熟練 7｜第 4 題",
@@ -226,8 +226,8 @@ lessons[31] = {
         {
           "title": "移動未知數項",
           "eq": "3x+5x-8=-1",
-          "desc": "減五倍艾克斯移到左邊，變成加五倍。",
-          "alt": "減五倍艾克斯移到左邊，變成加五倍。",
+          "desc": "減五倍 X 移到左邊，變成加五倍。",
+          "alt": "減五倍 X 移到左邊，變成加五倍。",
           "start": 0,
           "reveal": 0,
           "img": "work/solutions/page31/04-01.png",
@@ -238,8 +238,8 @@ lessons[31] = {
           "eq": "3x+5x=-1+8",
           "desc": "減八移到右邊變成加八，負一留在原位。",
           "alt": "減八移到右邊變成加八，負一留在原位。",
-          "start": 3.53,
-          "reveal": 3.53,
+          "start": 3.3,
+          "reveal": 3.3,
           "img": "work/solutions/page31/04-02.png",
           "width": 186
         },
@@ -248,8 +248,8 @@ lessons[31] = {
           "eq": "8x=7",
           "desc": "三加五是八，負一加八是七。",
           "alt": "三加五是八，負一加八是七。",
-          "start": 7.25,
-          "reveal": 7.25,
+          "start": 7.01,
+          "reveal": 7.01,
           "img": "work/solutions/page31/04-03.png",
           "width": 69
         },
@@ -258,14 +258,14 @@ lessons[31] = {
           "eq": "x=\\frac{7}{8}",
           "desc": "兩邊除以八，得到八分之七。",
           "alt": "兩邊除以八，得到八分之七。",
-          "start": 10.14,
-          "reveal": 10.14,
+          "start": 9.9,
+          "reveal": 9.9,
           "img": "work/solutions/page31/04-04.png",
           "width": 54
         }
       ],
       "video": "work/videos/page31/04.mp4",
-      "duration": 13.502
+      "duration": 13.262
     },
     {
       "name": "熟練 8｜第 1 題",
@@ -279,8 +279,8 @@ lessons[31] = {
         {
           "title": "展開左邊",
           "eq": "6-4x-6=3(x+7)",
-          "desc": "負二要分別乘進括號，得到負四倍艾克斯和負六。",
-          "alt": "負二要分別乘進括號，得到負四倍艾克斯和負六。",
+          "desc": "負二要分別乘進括號，得到負四倍 X 和負六。",
+          "alt": "負二要分別乘進括號，得到負四倍 X 和負六。",
           "start": 0,
           "reveal": 0,
           "img": "work/solutions/page31/05-01.png",
@@ -291,18 +291,18 @@ lessons[31] = {
           "eq": "-4x=3x+21",
           "desc": "左邊六和負六抵消，右邊把三分別乘進去。",
           "alt": "左邊六和負六抵消，右邊把三分別乘進去。",
-          "start": 4.38,
-          "reveal": 4.38,
+          "start": 4.06,
+          "reveal": 4.06,
           "img": "work/solutions/page31/05-02.png",
           "width": 152
         },
         {
           "title": "移項",
           "eq": "-4x-3x=21",
-          "desc": "右邊的三倍艾克斯移到左邊，變成減三倍。",
-          "alt": "右邊的三倍艾克斯移到左邊，變成減三倍。",
-          "start": 8.32,
-          "reveal": 8.32,
+          "desc": "右邊的三倍 X 移到左邊，變成減三倍。",
+          "alt": "右邊的三倍 X 移到左邊，變成減三倍。",
+          "start": 7.99,
+          "reveal": 7.99,
           "img": "work/solutions/page31/05-03.png",
           "width": 152
         },
@@ -311,8 +311,8 @@ lessons[31] = {
           "eq": "-7x=21",
           "desc": "負四再減三，係數是負七。",
           "alt": "負四再減三，係數是負七。",
-          "start": 12.2,
-          "reveal": 12.2,
+          "start": 11.59,
+          "reveal": 11.59,
           "img": "work/solutions/page31/05-04.png",
           "width": 100
         },
@@ -321,14 +321,14 @@ lessons[31] = {
           "eq": "x=21\\div (-7)=-3",
           "desc": "二十一除以負七，得到負三。",
           "alt": "二十一除以負七，得到負三。",
-          "start": 15.08,
-          "reveal": 15.08,
+          "start": 14.48,
+          "reveal": 14.48,
           "img": "work/solutions/page31/05-05.png",
           "width": 207
         }
       ],
       "video": "work/videos/page31/05.mp4",
-      "duration": 18.518
+      "duration": 17.918
     },
     {
       "name": "熟練 8｜第 2 題",
@@ -362,8 +362,8 @@ lessons[31] = {
         {
           "title": "移項",
           "eq": "-3x-15x=-34-2",
-          "desc": "十五倍艾克斯移到左邊變負，加二移到右邊變減二。",
-          "alt": "十五倍艾克斯移到左邊變負，加二移到右邊變減二。",
+          "desc": "十五倍 X 移到左邊變負，加二移到右邊變減二。",
+          "alt": "十五倍 X 移到左邊變負，加二移到右邊變減二。",
           "start": 6.96,
           "reveal": 6.96,
           "img": "work/solutions/page31/06-03.png",
@@ -374,8 +374,8 @@ lessons[31] = {
           "eq": "-18x=-36",
           "desc": "左邊係數是負十八，右邊是負三十六。",
           "alt": "左邊係數是負十八，右邊是負三十六。",
-          "start": 11.31,
-          "reveal": 11.31,
+          "start": 11.03,
+          "reveal": 11.03,
           "img": "work/solutions/page31/06-04.png",
           "width": 140
         },
@@ -384,14 +384,14 @@ lessons[31] = {
           "eq": "x=(-36)\\div (-18)=2",
           "desc": "負三十六除以負十八，得到正二。",
           "alt": "負三十六除以負十八，得到正二。",
-          "start": 15.0,
-          "reveal": 15.0,
+          "start": 14.72,
+          "reveal": 14.72,
           "img": "work/solutions/page31/06-05.png",
           "width": 230
         }
       ],
       "video": "work/videos/page31/06.mp4",
-      "duration": 18.734
+      "duration": 18.446
     },
     {
       "name": "熟練 8｜第 3 題",
@@ -405,8 +405,8 @@ lessons[31] = {
         {
           "title": "展開括號",
           "eq": "16+0.08x=10+0.1x",
-          "desc": "零點一乘一百是十，也要乘到艾克斯。",
-          "alt": "零點一乘一百是十，也要乘到艾克斯。",
+          "desc": "零點一乘一百是十，也要乘到 X 。",
+          "alt": "零點一乘一百是十，也要乘到 X 。",
           "start": 0,
           "reveal": 0,
           "img": "work/solutions/page31/07-01.png",
@@ -415,10 +415,10 @@ lessons[31] = {
         {
           "title": "移項",
           "eq": "0.08x-0.1x=10-16",
-          "desc": "零點一倍艾克斯移到左邊變負，十六移到右邊變負。",
-          "alt": "零點一倍艾克斯移到左邊變負，十六移到右邊變負。",
-          "start": 3.57,
-          "reveal": 3.57,
+          "desc": "零點一倍 X 移到左邊變負，十六移到右邊變負。",
+          "alt": "零點一倍 X 移到左邊變負，十六移到右邊變負。",
+          "start": 3.26,
+          "reveal": 3.26,
           "img": "work/solutions/page31/07-02.png",
           "width": 240
         },
@@ -427,8 +427,8 @@ lessons[31] = {
           "eq": "-0.02x=-6",
           "desc": "零點零八減零點一是負零點零二。",
           "alt": "零點零八減零點一是負零點零二。",
-          "start": 7.93,
-          "reveal": 7.93,
+          "start": 7.37,
+          "reveal": 7.37,
           "img": "work/solutions/page31/07-03.png",
           "width": 147
         },
@@ -437,8 +437,8 @@ lessons[31] = {
           "eq": "x=(-6)\\div (-0.02)",
           "desc": "兩邊除以負零點零二，負負得正。",
           "alt": "兩邊除以負零點零二，負負得正。",
-          "start": 11.15,
-          "reveal": 11.15,
+          "start": 10.59,
+          "reveal": 10.59,
           "img": "work/solutions/page31/07-04.png",
           "width": 197
         },
@@ -447,14 +447,14 @@ lessons[31] = {
           "eq": "x=600\\div 2=300",
           "desc": "被除數和除數同乘一百，六百除以二得三百。",
           "alt": "被除數和除數同乘一百，六百除以二得三百。",
-          "start": 14.4,
-          "reveal": 14.4,
+          "start": 13.83,
+          "reveal": 13.83,
           "img": "work/solutions/page31/07-05.png",
           "width": 185
         }
       ],
       "video": "work/videos/page31/07.mp4",
-      "duration": 19.046
+      "duration": 18.494
     },
     {
       "name": "熟練 8｜第 4 題",
@@ -468,8 +468,8 @@ lessons[31] = {
         {
           "title": "移動未知數項",
           "eq": "0.03x-0.1x-2=1.5",
-          "desc": "零點一倍艾克斯移到左邊，變成減法。",
-          "alt": "零點一倍艾克斯移到左邊，變成減法。",
+          "desc": "零點一倍 X 移到左邊，變成減法。",
+          "alt": "零點一倍 X 移到左邊，變成減法。",
           "start": 0,
           "reveal": 0,
           "img": "work/solutions/page31/08-01.png",
@@ -480,8 +480,8 @@ lessons[31] = {
           "eq": "0.03x-0.1x=1.5+2",
           "desc": "減二移到右邊變加二。",
           "alt": "減二移到右邊變加二。",
-          "start": 3.53,
-          "reveal": 3.53,
+          "start": 3.24,
+          "reveal": 3.24,
           "img": "work/solutions/page31/08-02.png",
           "width": 234
         },
@@ -490,8 +490,8 @@ lessons[31] = {
           "eq": "-0.07x=3.5",
           "desc": "左邊係數是負零點零七，右邊是三點五。",
           "alt": "左邊係數是負零點零七，右邊是三點五。",
-          "start": 5.8,
-          "reveal": 5.8,
+          "start": 5.5,
+          "reveal": 5.5,
           "img": "work/solutions/page31/08-03.png",
           "width": 141
         },
@@ -500,8 +500,8 @@ lessons[31] = {
           "eq": "x=3.5\\div (-0.07)",
           "desc": "正數除以負數，答案是負數。",
           "alt": "正數除以負數，答案是負數。",
-          "start": 9.64,
-          "reveal": 9.64,
+          "start": 9.35,
+          "reveal": 9.35,
           "img": "work/solutions/page31/08-04.png",
           "width": 181
         },
@@ -510,14 +510,14 @@ lessons[31] = {
           "eq": "x=350\\div (-7)=-50",
           "desc": "被除數和除數同乘一百，三百五十除以負七得負五十。",
           "alt": "被除數和除數同乘一百，三百五十除以負七得負五十。",
-          "start": 12.61,
-          "reveal": 12.61,
+          "start": 12.32,
+          "reveal": 12.32,
           "img": "work/solutions/page31/08-05.png",
           "width": 234
         }
       ],
       "video": "work/videos/page31/08.mp4",
-      "duration": 17.894
+      "duration": 17.606
     },
     {
       "name": "熟練 8｜第 5 題",
@@ -624,8 +624,8 @@ lessons[31] = {
         {
           "title": "合併括號內的項",
           "eq": "3x+2-10=3",
-          "desc": "五倍艾克斯互相抵消，中括號裡只剩十。",
-          "alt": "五倍艾克斯互相抵消，中括號裡只剩十。",
+          "desc": "五倍 X 互相抵消，中括號裡只剩十。",
+          "alt": "五倍 X 互相抵消，中括號裡只剩十。",
           "start": 7.46,
           "reveal": 7.46,
           "img": "work/solutions/page31/10-03.png",
@@ -636,8 +636,8 @@ lessons[31] = {
           "eq": "3x-8=3",
           "desc": "二減十等於負八。",
           "alt": "二減十等於負八。",
-          "start": 11.38,
-          "reveal": 11.38,
+          "start": 11.09,
+          "reveal": 11.09,
           "img": "work/solutions/page31/10-04.png",
           "width": 108
         },
@@ -646,8 +646,8 @@ lessons[31] = {
           "eq": "3x=3+8=11",
           "desc": "減八移到右邊變加八，得到十一。",
           "alt": "減八移到右邊變加八，得到十一。",
-          "start": 13.35,
-          "reveal": 13.35,
+          "start": 13.06,
+          "reveal": 13.06,
           "img": "work/solutions/page31/10-05.png",
           "width": 162
         },
@@ -656,14 +656,14 @@ lessons[31] = {
           "eq": "x=\\frac{11}{3}",
           "desc": "兩邊除以三，得到三分之十一。",
           "alt": "兩邊除以三，得到三分之十一。",
-          "start": 16.63,
-          "reveal": 16.63,
+          "start": 16.33,
+          "reveal": 16.33,
           "img": "work/solutions/page31/10-06.png",
           "width": 64
         }
       ],
       "video": "work/videos/page31/10.mp4",
-      "duration": 20.198
+      "duration": 19.91
     },
     {
       "name": "熟練 8｜第 7 題",
@@ -843,8 +843,8 @@ lessons[31] = {
         {
           "title": "移項",
           "eq": "3x-4x=-24-18",
-          "desc": "四倍艾克斯移到左邊變負，十八移到右邊也變負。",
-          "alt": "四倍艾克斯移到左邊變負，十八移到右邊也變負。",
+          "desc": "四倍 X 移到左邊變負，十八移到右邊也變負。",
+          "alt": "四倍 X 移到左邊變負，十八移到右邊也變負。",
           "start": 9.49,
           "reveal": 9.49,
           "img": "work/solutions/page31/13-03.png",
@@ -855,8 +855,8 @@ lessons[31] = {
           "eq": "-x=-42",
           "desc": "三倍減四倍是負一倍，負二十四減十八得負四十二。",
           "alt": "三倍減四倍是負一倍，負二十四減十八得負四十二。",
-          "start": 13.71,
-          "reveal": 13.71,
+          "start": 13.46,
+          "reveal": 13.46,
           "img": "work/solutions/page31/13-04.png",
           "width": 113
         },
@@ -865,14 +865,14 @@ lessons[31] = {
           "eq": "x=42",
           "desc": "兩邊同除以負一，得到四十二。",
           "alt": "兩邊同除以負一，得到四十二。",
-          "start": 18.24,
-          "reveal": 18.24,
+          "start": 17.99,
+          "reveal": 17.99,
           "img": "work/solutions/page31/13-05.png",
           "width": 69
         }
       ],
       "video": "work/videos/page31/13.mp4",
-      "duration": 21.902
+      "duration": 21.662
     },
     {
       "name": "熟練 9｜第 2 題",
@@ -896,8 +896,8 @@ lessons[31] = {
         {
           "title": "展開括號",
           "eq": "12-3x-24+8x=228",
-          "desc": "負二十四乘負的三分之艾克斯，得到正八倍艾克斯。",
-          "alt": "負二十四乘負的三分之艾克斯，得到正八倍艾克斯。",
+          "desc": "負二十四乘負的三分之 X ，得到正八倍 X 。",
+          "alt": "負二十四乘負的三分之 X ，得到正八倍 X 。",
           "start": 5.95,
           "reveal": 5.95,
           "img": "work/solutions/page31/14-02.png",
@@ -908,8 +908,8 @@ lessons[31] = {
           "eq": "5x-12=228",
           "desc": "負三倍加八倍是五倍，十二減二十四是負十二。",
           "alt": "負三倍加八倍是五倍，十二減二十四是負十二。",
-          "start": 10.36,
-          "reveal": 10.36,
+          "start": 9.82,
+          "reveal": 9.82,
           "img": "work/solutions/page31/14-03.png",
           "width": 148
         },
@@ -918,8 +918,8 @@ lessons[31] = {
           "eq": "5x=228+12=240",
           "desc": "減十二移到右邊變加十二，得到兩百四十。",
           "alt": "減十二移到右邊變加十二，得到兩百四十。",
-          "start": 14.66,
-          "reveal": 14.66,
+          "start": 14.11,
+          "reveal": 14.11,
           "img": "work/solutions/page31/14-04.png",
           "width": 216
         },
@@ -928,14 +928,14 @@ lessons[31] = {
           "eq": "x=240\\div 5=48",
           "desc": "兩百四十除以五，得到四十八。",
           "alt": "兩百四十除以五，得到四十八。",
-          "start": 18.59,
-          "reveal": 18.59,
+          "start": 18.04,
+          "reveal": 18.04,
           "img": "work/solutions/page31/14-05.png",
           "width": 171
         }
       ],
       "video": "work/videos/page31/14.mp4",
-      "duration": 22.142
+      "duration": 21.59
     },
     {
       "name": "熟練 9｜第 3 題",

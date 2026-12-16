@@ -54,7 +54,7 @@ lessons[29] = {
           "title": "算兔子的隻數",
           "eq": "18-x",
           "desc": "總隻數減掉雞的隻數。",
-          "alt": "雞和兔一共有十八隻。扣掉雞的隻數，兔子就有十八減去艾克斯隻。",
+          "alt": "雞和兔一共有十八隻。扣掉雞的隻數，兔子就有十八減去 X 隻。",
           "prompt": "知道雞有幾隻，怎麼算兔子有幾隻？",
           "start": 0,
           "reveal": 3.35,
@@ -65,9 +65,9 @@ lessons[29] = {
           "title": "算雞腳",
           "eq": "2x",
           "desc": "每隻雞有 2 隻腳。",
-          "alt": "一隻雞有兩隻腳，所以雞腳共有二乘以艾克斯隻。",
-          "start": 9.65,
-          "reveal": 9.65,
+          "alt": "一隻雞有兩隻腳，所以雞腳共有二乘以 X 隻。",
+          "start": 9.42,
+          "reveal": 9.42,
           "img": "work/solutions/page29/01-02.png",
           "width": 32
         },
@@ -75,9 +75,9 @@ lessons[29] = {
           "title": "算兔腳",
           "eq": "4(18-x)",
           "desc": "兔子的隻數要先括起來。",
-          "alt": "每隻兔子有四隻腳。把十八減去艾克斯括起來，整個乘以四。",
-          "start": 14.04,
-          "reveal": 14.04,
+          "alt": "每隻兔子有四隻腳。把十八減去 X 括起來，整個乘以四。",
+          "start": 13.52,
+          "reveal": 13.52,
           "img": "work/solutions/page29/01-03.png",
           "width": 99
         },
@@ -86,14 +86,14 @@ lessons[29] = {
           "eq": "2x+4(18-x)=48",
           "desc": "雞腳加兔腳，共 48 隻。",
           "alt": "把雞腳和兔腳加起來，等於四十八。題目只要列式，保留括號就可以了。",
-          "start": 20.0,
-          "reveal": 20.0,
+          "start": 19.18,
+          "reveal": 19.18,
           "img": "work/solutions/page29/01-04.png",
           "width": 204
         }
       ],
       "video": "work/videos/page29/01.mp4",
-      "duration": 27.278
+      "duration": 26.462
     },
     {
       "name": "熟練 1｜第 2 題",
@@ -152,7 +152,7 @@ lessons[29] = {
           "title": "每班 30 人",
           "eq": "30x",
           "desc": "先算已編入各班的人數。",
-          "alt": "每班三十人，共有艾克斯班，先編進去的有三十乘以艾克斯人。",
+          "alt": "每班三十人，共有 X 班，先編進去的有三十乘以 X 人。",
           "start": 0,
           "reveal": 0,
           "img": "work/solutions/page29/03-01.png",
@@ -163,8 +163,8 @@ lessons[29] = {
           "eq": "30x+12",
           "desc": "多出的 12 人也要算入。",
           "alt": "還有十二人沒有編進去，所以總人數要再加十二。",
-          "start": 5.6,
-          "reveal": 5.6,
+          "start": 4.99,
+          "reveal": 4.99,
           "img": "work/solutions/page29/03-02.png",
           "width": 96
         },
@@ -172,9 +172,9 @@ lessons[29] = {
           "title": "每班 32 人",
           "eq": "32x",
           "desc": "先假設每一班都坐滿。",
-          "alt": "如果每班都坐滿三十二人，就有三十二乘以艾克斯個座位。",
-          "start": 10.03,
-          "reveal": 10.03,
+          "alt": "如果每班都坐滿三十二人，就有三十二乘以 X 個座位。",
+          "start": 9.42,
+          "reveal": 9.42,
           "img": "work/solutions/page29/03-03.png",
           "width": 42
         },
@@ -184,8 +184,8 @@ lessons[29] = {
           "desc": "只有一班少 16 人。",
           "alt": "只有一班空了十六個位置，所以從全部座位扣掉十六，就得到實際人數。",
           "prompt": "有一班少十六人，要加還是減？",
-          "start": 15.16,
-          "reveal": 18.24,
+          "start": 14.21,
+          "reveal": 17.29,
           "img": "work/solutions/page29/03-04.png",
           "width": 96
         },
@@ -194,14 +194,14 @@ lessons[29] = {
           "eq": "30x+12=32x-16",
           "desc": "同一批學生，只有分班方式改變。",
           "alt": "兩種分法算的都是同一批學生，所以用等號把兩個式子連起來。",
-          "start": 24.27,
-          "reveal": 24.27,
+          "start": 23.32,
+          "reveal": 23.32,
           "img": "work/solutions/page29/03-05.png",
           "width": 213
         }
       ],
       "video": "work/videos/page29/03.mp4",
-      "duration": 30.11
+      "duration": 29.174
     },
     {
       "name": "熟練 1｜第 4 題",
